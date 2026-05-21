@@ -1,0 +1,20 @@
+[package]
+name = "lambda-cat"
+version = "0.1.0"
+edition = "2024"
+description = "Untyped lambda calculus interpreter built on comp-cat-rs. Lex, parse, and tree-walk evaluation expressed as Io effects with static dispatch and no panics."
+license = "MIT OR Apache-2.0"
+keywords = ["lambda-calculus", "interpreter", "category-theory", "monad", "type-driven"]
+categories = ["development-tools", "parser-implementations"]
+
+[dependencies]
+comp-cat-rs = "0.5"
+
+[dev-dependencies]
+proptest = "1"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+needless_pass_by_value = "warn"
+manual_map = "warn"
